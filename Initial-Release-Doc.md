@@ -64,7 +64,7 @@ The Add build process is a specific one, but can be changed if needed.
 Special thanks to all the CMDRs who helped with this project.
 
 - Clever Ape for the idea for the Ship Build System and webpage reviews.
-- UltraNeros for styling ideas on the Ship Build System.
+- UltraNeros for styling ideas on the Ship Build System as well as the first version of unitedsystems.org.
 - Loki for permission to expand scope.
 - Queen Eleanor for webpage reviews.
 - Pablok for his video.
